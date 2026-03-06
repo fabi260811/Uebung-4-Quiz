@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Ergebnis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+        <div class="pageHeader">
+            <h1>Quiz</h1>
+            <p class="subtle">Auswertung</p>
+        </div>
+
+        <div class="card">
+            <h2>Fertig!</h2>
+            <p id="resultText"></p>
+            <div class="actions">
+                <button id="restartBtn" type="button">Nochmal</button>
+                <button id="menuBtn" type="button">Hauptmenu</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        var scoreText = sessionStorage.getItem("quizScore");
+        var score = 0;
+        if (scoreText) score = parseInt(scoreText, 10);
+        if (isNaN(score)) score = 0;
+
+        var total = 5;
+        var percent = 0;
+        if (total > 0) percent = Math.round((score / total) * 100);
+
+        var resultText = document.getElementById("resultText");
+        resultText.textContent = "Du hast " + score + " von " + total + " Punkten erreicht (" + percent + "%).";
+
+        var restartBtn = document.getElementById("restartBtn");
+        restartBtn.addEventListener("click", function () {
+            sessionStorage.removeItem("quizScore");
+            window.location.href = "Level1.html";
+        });
+
+        var menuBtn = document.getElementById("menuBtn");
+        menuBtn.addEventListener("click", function () {
+            sessionStorage.removeItem("quizScore");
+            window.location.href = "index.html";
+        });
+    </script>
+</body>
+</html>
+

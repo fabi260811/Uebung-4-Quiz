@@ -1,0 +1,152 @@
+/* Einfaches Design - wie von einem Anfänger */
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+a {
+  color: blue;
+}
+
+.subtle {
+  color: #666;
+}
+
+.page {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.homeCard {
+  border: 1px solid #ccc;
+  background-color: white;
+  padding: 25px;
+  margin-top: 60px;
+}
+
+.homeCard .pageHeader {
+  text-align: center;
+}
+
+.homeCard .pageHeader h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.homeCard .pageHeader p {
+  margin-bottom: 20px;
+}
+
+.pageHeader h1 {
+  margin: 0 0 5px;
+  font-size: 24px;
+}
+
+.pageHeader p {
+  margin: 0 0 15px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+fieldset.card {
+  margin: 0;
+}
+
+legend {
+  font-weight: bold;
+}
+
+.answers {
+  margin-top: 10px;
+}
+
+.option {
+  display: block;
+  padding: 8px;
+  margin-bottom: 5px;
+  background-color: #eee;
+  cursor: pointer;
+}
+
+.option:hover {
+  background-color: #ddd;
+}
+
+.option.correct {
+  background-color: #90EE90;
+}
+
+.option.wrong {
+  background-color: #ffb6c1;
+}
+
+.actions {
+  margin-top: 15px;
+}
+
+button {
+  padding: 8px 16px;
+  font-size: 16px;
+  background-color: #ddd;
+  border: 1px solid #999;
+  cursor: pointer;
+  text-decoration: none;
+  color: black;
+}
+
+button:hover {
+  background-color: #ccc;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.feedback {
+  margin-top: 10px;
+}
+
+.feedback.good {
+  color: green;
+}
+
+.feedback.bad {
+  color: red;
+}
+
+.progress {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+/* Start-Button auf der ersten Seite */
+.startWrapper {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.startButton {
+  display: inline-block;
+  width: 100%;
+  max-width: 320px;
+  padding: 16px 40px;
+  font-size: 20px;
+  background-color: #ddd;
+  border: 1px solid #999;
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.startButton:hover {
+  background-color: #ccc;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quizes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="page">
+        <div class="homeCard">
+            <div class="pageHeader">
+                <h1>Quiz</h1>
+                <p class="subtle">5 Fragen – am Ende bekommst du eine Auswertung.</p>
+            </div>
+
+            <div class="startWrapper">
+                <a href="Level1.html" class="startButton" id="startBtn">Quiz starten</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        var startBtn = document.getElementById("startBtn");
+        startBtn.addEventListener("click", function () {
+            sessionStorage.removeItem("quizScore");
+        });
+    </script>
+</body>
+
+</html>

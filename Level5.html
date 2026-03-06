@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quizes - Level5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page">
+        <div class="pageHeader">
+            <h1>Quiz</h1>
+            <p class="subtle">Wähle pro Frage genau eine Antwort.</p>
+        </div>
+
+        <form id="quiz" class="quiz" data-level="5">
+            <fieldset class="card">
+                <legend id="questionText">Frage ...</legend>
+                <div id="answers" class="answers"></div>
+            </fieldset>
+
+            <div class="actions">
+                <button id="nextBtn" type="button">Nächste Frage</button>
+            </div>
+
+            <p id="feedback" class="feedback"></p>
+            <p id="progress" class="progress subtle"></p>
+        </form>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+</html>
+
